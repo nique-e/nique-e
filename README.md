@@ -31,8 +31,7 @@ Here are some of my active projects:
 - 🔹 **Books Store Website** — Practicing DOM + UI  
 - 🔹 **Mini JS Projects** — Small experiments
 
-*(Pin your top 3–4 best repos after adding this README)*
-
+ 
 ---
 
 ## 🎯 Goals (Next 6 Months)  
